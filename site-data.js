@@ -12,7 +12,7 @@ window.SITE = {
   "github": "https://github.com/242666",
   "orcid": "",
   "cv": "",
-  "scholar": "https://scholar.google.com/citations?hl=en&user=NXmQSX4AAAAJ",
+  "scholar": "https://scholar.google.com/citations?user=NXmQSX4AAAAJ&hl=en",
   "bioEN": "I am a direct-entry Ph.D. student in Computer Science and Technology at the School of Computer Science and Engineering, University of Electronic Science and Technology of China (UESTC), supervised by Prof. Chaoning Zhang. I received my undergraduate education in Software Engineering (Digital Animation) at UESTC from 2022 to 2026. My research interests focus on AI for Science (AI4S), particularly PDE simulation and numerical solution using neural operators, as well as AI agents, large language models, and computer vision.",
   "bioCN": "大家好，我是卞浩宇，目前在电子科技大学计算机科学与工程学院攻读计算机科学与技术专业博士学位（本科直博），师从张超宁教授。2022—2026 年就读于电子科技大学信息与软件工程学院软件工程（数字动漫）专业。我的主要研究方向包括 AI for Science（AI4S），重点关注偏微分方程（PDE）的仿真与求解、神经算子，同时开展智能体与大语言模型、计算机视觉相关研究。",
   "interests": [
@@ -184,7 +184,7 @@ window.SITE = {
     },
     {
       "title": "LoViF 2026 Challenge on Real-World All-in-One Image Restoration: Methods and Results",
-      "authors": "Xiang Chen, et al., Jiayu Wang, Yichen Xiang, Huayi Qi, Haoyu Bian, Yiran Li, Sunlichen Zhou",
+      "authors": "Xiang Chen, Hao Li, Jiangxin Dong, Jinshan Pan, Xin Li, Xin He, Naiwei Chen, Shengyuan Li, Fengning Liu, Haoyi Lv, …, Jiayu Wang, Yichen Xiang, Huayi Qi, Haoyu Bian, Yiran Li, Sunlichen Zhou",
       "year": 2026,
       "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops, 2026, pp. 4927–4935.",
       "paper": "https://openaccess.thecvf.com/content/CVPR2026W/LoViF/html/Chen_LoViF_2026_Challenge_on_Real-World_All-in-One_Image_Restoration_Methods_and_CVPRW_2026_paper.html",
@@ -203,7 +203,7 @@ window.SITE = {
     },
     {
       "title": "NTIRE 2025 Challenge on Day and Night Raindrop Removal for Dual-Focused Images: Methods and Results",
-      "authors": "Xin Li, et al., Jiayu Wang, Haoyu Bian, Haoran Sun, et al.",
+      "authors": "Xin Li, Yeying Jin, Xin Jin, Zongwei Wu, Bingchen Li, Yufei Wang, Wenhan Yang, Yu Li, Zhibo Chen, Bihan Wen, …, Jiayu Wang, Haoyu Bian, Haoran Sun, …",
       "year": 2025,
       "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops, 2025, pp. 1172–1183.",
       "paper": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Li_NTIRE_2025_Challenge_on_Day_and_Night_Raindrop_Removal_for_CVPRW_2025_paper.html",
@@ -216,17 +216,22 @@ window.SITE = {
         {
           "label": "Results & Team",
           "url": "https://arxiv.org/html/2504.12711"
+        },
+        {
+          "label": "Supplementary Materials (CVF)",
+          "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Li_NTIRE_2025_Challenge_on_Day_and_Night_Raindrop_Removal_for_CVPRW_2025_paper.html"
         }
       ],
       "highlight": "CVPRW 2025 · NTIRE Workshop · LPIPS Rank 1 (0.2130)",
-      "noteEN": "Team MPLNet: Jiayu Wang, Haoyu Bian, Haoran Sun.",
-      "noteCN": "MPLNet 队伍：Jiayu Wang、Haoyu Bian、Haoran Sun；LPIPS 单项第一。"
+      "noteEN": "Team MPLNet: Jiayu Wang, Haoyu Bian, Haoran Sun. Supplementary materials are available via the CVF paper page (supp link).",
+      "noteCN": "MPLNet 队伍：Jiayu Wang、Haoyu Bian、Haoran Sun。LPIPS 单项第一；补充材料可通过 CVF 论文页的 supp 链接查看。",
+      "relatedScholarRecord": "lintire"
     },
     {
       "title": "Autoregression-Free Neural Operators for Time-Dependent PDEs",
       "authors": "Jiaquan Zhang, Caiyan Qin, Haoyu Bian, Libin Cai, Yi Lu, Chaoning Zhang, Wei Dong, Yuanfang Guo, Yang Yang, Heng Tao Shen",
       "year": 2026,
-      "venue": "arXiv preprint, 2026.",
+      "venue": "arXiv preprint arXiv:2605.25413, 2026.",
       "paper": "https://arxiv.org/abs/2605.25413",
       "code": "",
       "project": "",
@@ -239,7 +244,7 @@ window.SITE = {
       "title": "CAP-CoT: Cycle Adversarial Prompt for Improving Chain of Thoughts in LLM Reasoning",
       "authors": "Shuxu Chen, Yitian Zhou, Jiaquan Zhang, Haoyu Bian, Wenrui Hu, Aming Wu, Sungyoung Lee, Chaoning Zhang, Hyundong Shin",
       "year": 2026,
-      "venue": "arXiv preprint, 2026.",
+      "venue": "arXiv preprint arXiv:2604.23270, 2026.",
       "paper": "https://arxiv.org/abs/2604.23270",
       "code": "",
       "project": "",
@@ -252,7 +257,7 @@ window.SITE = {
       "title": "Weak-Link Optimization for Multi-Agent Reasoning and Collaboration",
       "authors": "Haoyu Bian, Chaoning Zhang, Jiaquan Zhang, Xingyao Li, Yuanfang Guo, Wei Dong, Yang Yang",
       "year": 2026,
-      "venue": "arXiv preprint, 2026. First Author",
+      "venue": "arXiv preprint arXiv:2604.15972, 2026.",
       "paper": "https://arxiv.org/abs/2604.15972",
       "code": "",
       "project": "",
@@ -264,9 +269,9 @@ window.SITE = {
     },
     {
       "title": "Optimizing Soft Prompt Tuning via Structural Evolution",
-      "authors": "Zhenzhen Huang, Chaoning Zhang, Haoyu Bian, Songbo Zhang, Chi-Lok Andy Tai, Jiaquan Zhang, Caiyan Qin, Jingjing Qu, Yalan Ye, Yang Yang, Heng Tao Shen",
+      "authors": "Zhenzhen Huang, Chaoning Zhang, Haoyu Bian, Songbo Zhang, Chi-lok Andy Tai, Jiaquan Zhang, Caiyan Qin, Jingjing Qu, Yalan Ye, Yang Yang, Heng Tao Shen",
       "year": 2026,
-      "venue": "arXiv preprint, 2026.",
+      "venue": "arXiv preprint arXiv:2602.16500, 2026.",
       "paper": "https://arxiv.org/abs/2602.16500",
       "code": "",
       "project": "",
@@ -279,21 +284,8 @@ window.SITE = {
       "title": "Rethinking Input Domains in Physics-Informed Neural Networks via Geometric Compactification Mappings",
       "authors": "Zhenzhen Huang, Haoyu Bian, Jiaquan Zhang, Yibei Liu, Kuien Liu, Caiyan Qin, Guoqing Wang, Yang Yang, Chaoning Zhang",
       "year": 2026,
-      "venue": "arXiv preprint, 2026.",
+      "venue": "arXiv preprint arXiv:2602.16193, 2026.",
       "paper": "https://arxiv.org/abs/2602.16193",
-      "code": "",
-      "project": "",
-      "date": "2026",
-      "featured": false,
-      "category": "preprint",
-      "extras": []
-    },
-    {
-      "title": "AgentIF-OneDay: A Task-level Instruction-Following Benchmark for General AI Agents in Daily Scenarios",
-      "authors": "Kaiyuan Chen, et al., Haoyu Bian, et al.",
-      "year": 2026,
-      "venue": "arXiv preprint, 2026.",
-      "paper": "https://arxiv.org/abs/2601.20613",
       "code": "",
       "project": "",
       "date": "2026",
@@ -305,11 +297,24 @@ window.SITE = {
       "title": "DatasetAgent: A Novel Multi-Agent System for Auto-Constructing Datasets from Real-World Images",
       "authors": "Haoran Sun, Haoyu Bian, Shaoning Zeng, Yunbo Rao, Xu Xu, Lin Mei, Jianping Gou",
       "year": 2025,
-      "venue": "arXiv preprint, 2025.",
+      "venue": "arXiv preprint arXiv:2507.08648, 2025.",
       "paper": "https://arxiv.org/abs/2507.08648",
       "code": "",
       "project": "",
       "date": "2025",
+      "featured": false,
+      "category": "preprint",
+      "extras": []
+    },
+    {
+      "title": "Algebraic Loss Augmentation: Steering Conflicting Residuals in Physics-Informed Neural Networks for Coupled Partial Differential Equations",
+      "authors": "Qiang He, Greg Zhu, Weifeng Huang, Jian Chen, Xihe Liu, Chaoning Zhang, Caiyan Qin, Haoyu Bian, Yang Hu",
+      "year": "SSRN",
+      "venue": "Available at SSRN 7435139.",
+      "paper": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7435139",
+      "code": "",
+      "project": "",
+      "date": "",
       "featured": false,
       "category": "preprint",
       "extras": []
