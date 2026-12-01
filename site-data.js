@@ -2,7 +2,7 @@
 window.SITE = {
   "name": "Haoyu Bian",
   "nameCN": "卞浩宇",
-  "tagline": "Beyond Answers, Towards Understanding.",
+  "tagline": "’Cause I see sparks fly whenever you smile.",
   "portrait": "assets/profile.jpg",
   "affiliationEN": "University of Electronic Science and Technology of China (UESTC)",
   "affiliationCN": "电子科技大学 · 计算机科学与工程学院",
@@ -13,32 +13,26 @@ window.SITE = {
   "orcid": "",
   "cv": "",
   "scholar": "https://scholar.google.com/citations?hl=en&user=NXmQSX4AAAAJ",
-  "bioEN": "I am a direct-entry Ph.D. student in Computer Science and Technology at the School of Computer Science and Engineering, University of Electronic Science and Technology of China (UESTC), supervised by Prof. Chaoning Zhang. I received my undergraduate education in Software Engineering (Digital Animation) at UESTC from 2022 to 2026. My research focuses on AI agents, multi-agent reasoning and collaboration, and the application and optimization of large language models. I am also interested in computer vision, particularly image restoration and multimodal visual understanding.",
-  "bioCN": "大家好，我是卞浩宇，目前在电子科技大学计算机科学与工程学院攻读计算机科学与技术专业博士学位（本科直博），师从张超宁教授。2022—2026 年就读于电子科技大学信息与软件工程学院软件工程（数字动漫）专业。我的主要研究方向为 AI Agent、多智能体推理与协作、大语言模型的推理应用与优化，同时关注计算机视觉，尤其是图像复原与多模态视觉理解。",
+  "bioEN": "I am a direct-entry Ph.D. student in Computer Science and Technology at the School of Computer Science and Engineering, University of Electronic Science and Technology of China (UESTC), supervised by Prof. Chaoning Zhang. I received my undergraduate education in Software Engineering (Digital Animation) at UESTC from 2022 to 2026. My research interests focus on AI for Science (AI4S), particularly PDE simulation and numerical solution using neural operators, as well as AI agents, large language models, and computer vision.",
+  "bioCN": "大家好，我是卞浩宇，目前在电子科技大学计算机科学与工程学院攻读计算机科学与技术专业博士学位（本科直博），师从张超宁教授。2022—2026 年就读于电子科技大学信息与软件工程学院软件工程（数字动漫）专业。我的主要研究方向包括 AI for Science（AI4S），重点关注偏微分方程（PDE）的仿真与求解、神经算子，同时开展智能体与大语言模型、计算机视觉相关研究。",
   "interests": [
     {
-      "en": "AI Agents & Multi-Agent Systems",
-      "cn": "AI Agent 与多智能体系统",
-      "detailEN": "Agent architecture, communication, collaboration and reasoning enhancement.",
-      "detailCN": "智能体架构、通信机制、协作策略与推理增强。"
+      "en": "AI for Science (AI4S)",
+      "cn": "AI for Science（AI4S）",
+      "detailEN": "PDE simulation and solution, neural operators, and scientific machine learning.",
+      "detailCN": "偏微分方程（PDE）仿真与求解、神经算子与科学机器学习。"
     },
     {
-      "en": "LLM Reasoning & Optimization",
-      "cn": "大语言模型推理与优化",
-      "detailEN": "Reliable reasoning, prompt optimization and agentic applications.",
-      "detailCN": "可靠推理、提示优化与大模型智能体应用。"
+      "en": "AI Agents & Large Language Models",
+      "cn": "智能体与大语言模型",
+      "detailEN": "Agent architectures, multi-agent collaboration, LLM reasoning and optimization.",
+      "detailCN": "智能体架构、多智能体协作、大语言模型推理与优化。"
     },
     {
-      "en": "Computer Vision & Multimodal Learning",
-      "cn": "计算机视觉与多模态学习",
-      "detailEN": "Image restoration, salient object detection and multimodal perception.",
-      "detailCN": "图像复原、显著性目标检测与多模态感知。"
-    },
-    {
-      "en": "Scientific Machine Learning",
-      "cn": "科学机器学习",
-      "detailEN": "Collaborative research on neural operators and physics-informed learning.",
-      "detailCN": "神经算子与物理信息学习相关合作研究。"
+      "en": "Computer Vision",
+      "cn": "计算机视觉",
+      "detailEN": "Image restoration, salient object detection, and multimodal visual understanding.",
+      "detailCN": "图像复原、显著性目标检测与多模态视觉理解。"
     }
   ],
   "education": [
@@ -54,8 +48,8 @@ window.SITE = {
       "en": "Undergraduate studies in Software Engineering (Digital Animation)",
       "cn": "电子科技大学 · 软件工程（数字动漫）",
       "date": "2022.09–2026.06",
-      "detailEN": "School of Information and Software Engineering, UESTC. GPA: 3.75/4.0; major ranking: 19/90.",
-      "detailCN": "信息与软件工程学院；GPA：3.75/4.0，专业排名：19/90。",
+      "detailEN": "School of Information and Software Engineering, UESTC.",
+      "detailCN": "信息与软件工程学院。",
       "url": ""
     },
     {
@@ -69,27 +63,19 @@ window.SITE = {
   ],
   "experience": [
     {
-      "en": "Multi-Agent Reasoning Optimization and Architecture Design",
-      "cn": "多智能体架构推理优化与架构设计",
-      "date": "2025.05–Present",
-      "detailEN": "Supervisor: Prof. Chaoning Zhang, UESTC. Research initiated during undergraduate studies; explored agent communication, collaboration, output protocols and reasoning enhancement.",
-      "detailCN": "指导教师：张超宁教授。自本科科研训练起，围绕多智能体通信协议、协作机制、输出策略和推理增强开展研究。",
-      "url": ""
-    },
-    {
-      "en": "Research Internship / Undergraduate Research — AI Agents and LLM Applications",
-      "cn": "科研实习与本科科研 — AI Agent 与大模型应用开发",
+      "en": "Undergraduate Research Internship",
+      "cn": "本科科研实习",
       "date": "2024–2026",
-      "detailEN": "Mentor: Researcher Shaoning Zeng, Yangtze Delta Region Institute (Huzhou), UESTC. Worked on prompt engineering, memory, planning, tool use and automated annotation and analysis. The internship project recorded in the CV ran from Aug. 2024 to May 2025.",
-      "detailCN": "指导教师：曾少宁研究员，电子科技大学长三角研究院（湖州）。围绕提示工程、记忆机制、工具调用、规划推理与自动化标注开展研究及应用开发。简历所载实习项目时间为 2024.08—2025.05。",
+      "detailEN": "Mentor: Researcher Shaoning Zeng, Yangtze Delta Region Institute (Huzhou), UESTC.",
+      "detailCN": "指导教师：曾少宁研究员，电子科技大学长三角研究院（湖州）。",
       "url": ""
     },
     {
-      "en": "Undergraduate Research — Multimodal Medical Image Fusion",
-      "cn": "本科科研 — 多模态医学图像融合与应用",
+      "en": "Undergraduate Research Internship",
+      "cn": "本科科研实习",
       "date": "2023–2026",
-      "detailEN": "Mentor: Assoc. Prof. Yunbo Rao, School of Information and Software Engineering, UESTC. Studied CT, MRI and PET image fusion, preprocessing, registration, CNN/Transformer methods and quality evaluation. The specific CV project ran from Jul. 2023 to Dec. 2024.",
-      "detailCN": "指导教师：饶云波副教授，电子科技大学信息与软件工程学院。研究 CT、MRI、PET 等多模态医学图像的预处理、配准、融合与质量评估，以及 CNN/Transformer 融合方法。简历所载具体课题时间为 2023.07—2024.12。",
+      "detailEN": "Mentor: Assoc. Prof. Yunbo Rao, School of Information and Software Engineering, UESTC.",
+      "detailCN": "指导教师：饶云波副教授，电子科技大学信息与软件工程学院。",
       "url": ""
     }
   ],
@@ -402,41 +388,33 @@ window.SITE = {
       "en": "Prof. Chaoning Zhang — Ph.D. Supervisor",
       "cn": "张超宁 教授 — 博士生导师",
       "date": "",
-      "detailEN": "Professor and doctoral supervisor, UESTC; national-level young talent (overseas track).",
-      "detailCN": "电子科技大学计算机科学与工程学院教授、博士生导师；国家级青年人才（海外）。",
-      "url": "https://scholar.google.com/citations?user=lvhxhyQAAAAJ&hl=en"
+      "detailEN": "Professor and doctoral supervisor, UESTC; national-level young talent (overseas track). Research: computer vision, multimodal foundation models, generative AI, embodied intelligence, and adversarial robustness.",
+      "detailCN": "电子科技大学计算机科学与工程学院教授、博士生导师；国家级青年人才（海外）。研究方向：计算机视觉、多模态大模型、生成式 AI、具身智能与对抗鲁棒性。",
+      "url": "https://scholar.google.com/citations?user=lvhxhyQAAAAJ&hl=en",
+      "homepage": "https://chaoningzhang.github.io/zh/",
+      "source": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/21502?yxsh=08"
     },
     {
       "en": "Researcher Shaoning Zeng — Research Mentor",
       "cn": "曾少宁 研究员 — 科研指导教师",
       "date": "",
-      "detailEN": "Yangtze Delta Region Institute (Huzhou), UESTC.",
-      "detailCN": "电子科技大学长三角研究院（湖州）。",
-      "url": "https://scholar.google.com/citations?user=4ySzHlYAAAAJ&hl=en"
+      "detailEN": "Researcher and head of the DICT research team, Yangtze Delta Region Institute (Huzhou), UESTC. Research: self-evolving AI agents, autonomous robotic perception, computer vision, and medical image analysis.",
+      "detailCN": "电子科技大学长三角研究院（湖州）研究员，数智融合创新研究团队（DICT）负责人。研究方向：自进化 AI 智能体、机器人自主感知、计算机视觉、医学影像分析。",
+      "url": "https://scholar.google.com/citations?user=4ySzHlYAAAAJ&hl=en",
+      "homepage": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/21286?yxsh=08",
+      "source": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/21286?yxsh=08"
     },
     {
       "en": "Assoc. Prof. Yunbo Rao — Research Mentor",
       "cn": "饶云波 副教授 — 科研指导教师",
       "date": "",
-      "detailEN": "School of Information and Software Engineering, UESTC.",
-      "detailCN": "电子科技大学信息与软件工程学院。",
-      "url": ""
-    },
-    {
-      "en": "Research collaborator — Scholar profile 1",
-      "cn": "合作导师 — Google Scholar 主页 1",
-      "date": "",
-      "detailEN": "",
-      "detailCN": "",
-      "url": "https://scholar.google.com/citations?user=q4n7oe0AAAAJ&hl=en"
-    },
-    {
-      "en": "Research collaborator — Scholar profile 2",
-      "cn": "合作导师 — Google Scholar 主页 2",
-      "date": "",
-      "detailEN": "",
-      "detailCN": "",
-      "url": "https://scholar.google.com/citations?user=sT7no4gAAAAJ&hl=en"
+      "detailEN": "Associate professor and doctoral supervisor, School of Information and Software Engineering, UESTC. Research: AI, image and video processing, 3D reconstruction, virtual reality, and medical image processing.",
+      "detailCN": "电子科技大学信息与软件工程学院副教授、博士生导师。研究方向：人工智能、图像与视频处理、三维重建、虚拟现实及医学图像处理。",
+      "url": "https://faculty.uestc.edu.cn/raoyunbo/zh_CN/index.htm",
+      "homepage": "https://faculty.uestc.edu.cn/raoyunbo/zh_CN/index.htm",
+      "source": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/11811?yxsh=09",
+      "photo": "https://jsj.njtc.edu.cn/__local/4/F5/48/E015709F74E84FBAB79761D04A8_978BB826_47D8D.jpg",
+      "photoSource": "https://jsj.njtc.edu.cn/info/1096/40961.htm"
     }
   ],
   "projects": [
