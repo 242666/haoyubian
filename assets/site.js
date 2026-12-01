@@ -13,29 +13,34 @@ const chain='<path d="M10 13a4 4 0 006 0l4-4a4 4 0 00-6-6l-2 2M14 11a4 4 0 00-6 
 const mail='<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>';
 const file='<path d="M6 3h8l4 4v14H6zM14 3v5h5M9 13h6M9 17h6"/>';
 const name=t(d.name,d.nameCN), other=t(d.nameCN,d.name);
-const sections=[['about',t('About','关于')],['research',t('Research','研究方向')],['publications',t('Publications','论文')],['news',t('News','动态')],['contact',t('Contact','联系')]];
+const sections=[['about',t('About','关于')],['education',t('Education','教育')],['research',t('Research','研究方向')],['publications',t('Publications','论文')],['projects',t('Projects','项目')],['awards',t('Awards','荣誉')],['contact',t('Contact','联系')]];
 document.title=`${name} | ${d.tagline}`;
 document.getElementById('header').innerHTML=`<nav class="nav" aria-label="${t('Main navigation','主导航')}"><a class="brand" href="#about">${esc(d.name)} / ${esc(d.tagline)}</a><div class="navlinks">${sections.map(([id,s])=>`<a href="#${id}">${s}</a>`).join('')}<a class="lang" href="${cn?'index.html':'about-cn.html'}">${cn?'English':'中文'}</a></div></nav>`;
 const role=[t(d.positionEN,d.positionCN),t(d.affiliationEN,d.affiliationCN)].filter(Boolean);
 document.getElementById('sidebar').innerHTML=`<img class="portrait" src="${href(d.portrait)}" alt="${esc(name)}"><div><h2 class="name" style="border:0;padding:0">${esc(name)}</h2><p class="cnname">${esc(other)}</p>${role.map(r=>`<p class="role">${esc(r)}</p>`).join('')}</div><div class="social">${link(d.email?'mailto:'+d.email:'','Email',mail)}${link(d.scholar,'Google Scholar',cap)}${link(d.github,'GitHub',chain)}${link(d.orcid,'ORCID',chain)}${link(d.cv,'CV',file)}</div><hr class="side-rule"><p class="side-note">${t('Research in artificial intelligence and machine learning.','人工智能与机器学习研究。')}</p>`;
 const section=(id,title,html)=>html?`<section id="${id}"><h2>${title}</h2>${html}</section>`:'';
-const list=(entries)=>entries.map(x=>`<div class="listrow"><strong>${esc(t(x.en,x.cn))}</strong>${x.date?` <span class="date">${esc(x.date)}</span>`:''}${t(x.detailEN,x.detailCN)?`<div class="small">${esc(t(x.detailEN,x.detailCN))}</div>`:''}</div>`).join('');
-const publications=[...d.publications].sort((a,b)=>b.year-a.year||Number(b.featured)-Number(a.featured)||b.date.localeCompare(a.date));
-let lastYear=null;
-const pubs=publications.map(p=>{
+const list=(entries=[])=>entries.map(x=>`<div class="listrow"><strong>${x.url?a(x.url,t(x.en,x.cn)):esc(t(x.en,x.cn))}</strong>${x.date?` <span class="date">${esc(x.date)}</span>`:''}${t(x.detailEN,x.detailCN)?`<div class="small">${esc(t(x.detailEN,x.detailCN))}</div>`:''}</div>`).join('');
+const publications=[...d.publications];
+const renderPubs=(items)=>{let lastYear=null;return items.map(p=>{
  const head=lastYear===p.year?'':`<div class="year">${esc(p.year)}</div>`;lastYear=p.year;
- const authors=esc(p.authors).replaceAll(esc(d.name),`<strong>${esc(d.name)}</strong>`);
- return head+`<article class="pub"><a class="pub-title" href="${href(p.paper)}">${esc(p.title)}</a><p class="authors">${authors}</p><p class="venue">${esc(p.venue)}</p><div class="paperlinks">${a(p.paper,t('Paper','论文'))}${a(p.code,t('Code','代码'))}${a(p.project,t('Project','项目'))}</div></article>`;
-}).join('');
+ const authors=esc(p.authors).replace(/Haoyu Bian(\\*)?/g,'<strong>Haoyu Bian$1</strong>');
+ return head+`<article class="pub"><a class="pub-title" href="${href(p.paper)}">${esc(p.title)}</a><p class="authors">${authors}</p><p class="venue">${esc(p.venue)}</p>${p.highlight?`<p class="pub-highlight">${esc(p.highlight)}</p>`:''}${t(p.noteEN,p.noteCN)?`<p class="small">${esc(t(p.noteEN,p.noteCN))}</p>`:''}<div class="paperlinks">${a(p.paper,t('Paper','论文'))}${a(p.code,t('Code','代码'))}${a(p.project,t('Challenge','赛事'))}${(p.extras||[]).map(x=>a(x.url,x.label)).join('')}</div></article>`;
+}).join('');};
+const pubs=renderPubs(publications.filter(p=>p.category!=='preprint'));
+const preprints=renderPubs(publications.filter(p=>p.category==='preprint'));
 const news=d.news.map(n=>`<div class="news-row"><time class="date" datetime="${esc(n.date)}">${esc(n.date)}</time><div>${esc(t(n.en,n.cn))} ${a(n.url,t('Paper','论文'))}</div></div>`).join('');
 document.getElementById('main').innerHTML=`
 <section id="about"><p class="eyebrow">${t('Academic Homepage','个人学术主页')}</p><h1>${t('About Me','关于我')}</h1><p class="tagline">${esc(d.tagline)}</p><p class="bio">${esc(t(d.bioEN,d.bioCN))}</p><p class="bio">${t('I welcome academic discussions and research collaboration.','欢迎学术交流与科研合作。')}</p></section>
 ${section('research',t('Research Interests','研究方向'),`<div class="interest-grid">${d.interests.map(r=>`<div class="interest"><h3>${esc(t(r.en,r.cn))}</h3><p>${esc(t(r.detailEN,r.detailCN))}</p></div>`).join('')}</div>`)}
 ${section('news',t('News','学术动态'),`<div class="news">${news}</div>`)}
+${section('advisors',t('Advisors and Research Mentors','导师与合作指导教师'),list(d.advisors))}
 ${section('education',t('Education','教育背景'),list(d.education))}
 ${section('experience',t('Research Experience','科研经历'),list(d.experience))}
-${section('publications',t('Selected Publications','代表性论文'),`<p class="small">${t('For more publications, please visit my','更多论文请参阅我的')} ${a(d.scholar,'Google Scholar')}.</p>${pubs}`)}
+${section('publications',t('Publications','论文成果'),`<p class="small">${t('For more publications, please visit my','更多论文请参阅我的')} ${a(d.scholar,'Google Scholar')}.</p>${pubs}`)}
+${section('preprints',t('Preprints','预印本'),preprints)}
+${section('projects',t('Projects','实践项目'),list(d.projects))}
 ${section('awards',t('Honors & Awards','荣誉与奖励'),list(d.awards))}
+${section('activities',t('Other Activities','其他经历'),list(d.activities))}
 ${section('services',t('Academic Service','学术服务'),list(d.services))}
 ${section('contact',t('Contact','联系方式'),`<p>${t('Interested in discussing research?','欢迎就研究问题开展交流。')} ${d.email?a('mailto:'+d.email,d.email):a(d.scholar,'Google Scholar')}</p>${d.github?`<p>${a(d.github,'GitHub')}</p>`:''}`)}
 `;
