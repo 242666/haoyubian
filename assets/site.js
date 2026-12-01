@@ -1,6 +1,8 @@
 
 (() => {
 'use strict';
+document.addEventListener('error',function(e){const img=e.target;if(!img.matches||!img.matches('img.advisor-photo'))return;const remote=img.dataset.remote;const fallback=img.dataset.fallback;if(remote&&remote!=='#'){img.dataset.remote='';img.src=remote;}else if(fallback&&fallback!=='#'){img.dataset.fallback='';img.src=fallback;}else{img.hidden=true;img.nextElementSibling.hidden=false;}},true);
+
 const d=window.SITE, cn=document.documentElement.lang==='zh-CN';
 const t=(en,zh)=>cn?zh:en;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -20,7 +22,7 @@ const role=[t(d.positionEN,d.positionCN),t(d.affiliationEN,d.affiliationCN)].fil
 document.getElementById('sidebar').innerHTML=`<img class="portrait" src="${href(d.portrait)}" alt="${esc(name)}"><div><h2 class="name" style="border:0;padding:0">${esc(name)}</h2><p class="cnname">${esc(other)}</p>${role.map(r=>`<p class="role">${esc(r)}</p>`).join('')}</div><div class="social">${link(d.email?'mailto:'+d.email:'','Email',mail)}${link(d.scholar,'Google Scholar',cap)}${link(d.github,'GitHub',chain)}${link(d.orcid,'ORCID',chain)}${link(d.cv,'CV',file)}</div><hr class="side-rule"><p class="side-note">${t('AI for Science · AI Agents & LLMs · Computer Vision','AI4S · 智能体与大语言模型 · 计算机视觉')}</p>`;
 const section=(id,title,html)=>html?`<section id="${id}"><h2>${title}</h2>${html}</section>`:'';
 const list=(entries=[])=>entries.map(x=>`<div class="listrow"><strong>${x.url?a(x.url,t(x.en,x.cn)):esc(t(x.en,x.cn))}</strong>${x.date?` <span class="date">${esc(x.date)}</span>`:''}${t(x.detailEN,x.detailCN)?`<div class="small">${esc(t(x.detailEN,x.detailCN))}</div>`:''}</div>`).join('');
-const advisorList=(entries=[])=>entries.map(x=>`<div class="advisor-row">${x.photo?`<a class="advisor-photo-link" href="${href(x.photoSource||x.homepage)}"><img class="advisor-photo" src="${href(x.photo)}" alt="${esc(t(x.en,x.cn))}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.hidden=true"></a>`:''}<div><strong>${a(x.url,t(x.en,x.cn))||esc(t(x.en,x.cn))}</strong><div class="small">${esc(t(x.detailEN,x.detailCN))}</div><div class="paperlinks">${x.homepage&&x.homepage!==x.url?a(x.homepage,t('Homepage','个人主页')):''}${x.source&&x.source!==x.homepage?a(x.source,t('Faculty profile','教师介绍')):''}</div></div></div>`).join('');
+const advisorList=(entries=[])=>entries.map(x=>`<div class="advisor-row">${x.photo?`<a class="advisor-photo-link" href="${href(x.photoSource||x.homepage)}" aria-label="${esc(t(x.en,x.cn))}"><img class="advisor-photo" src="${href(x.photoLocal||x.photo)}" data-remote="${href(x.photoLocal?x.photo:x.photoFallback||'')}" data-fallback="${href(x.photoLocal?x.photoFallback||'':'')}" alt="${esc(t(x.en,x.cn))}" loading="lazy" referrerpolicy="no-referrer"><span class="advisor-initials" hidden>${esc(x.en.split(' ').filter(v=>!v.endsWith('.')&&v!=='Researcher').slice(0,2).map(v=>v[0]).join(''))}</span></a>`:''}<div><strong>${a(x.url,t(x.en,x.cn))||esc(t(x.en,x.cn))}</strong><div class="small">${esc(t(x.detailEN,x.detailCN))}</div><div class="paperlinks">${x.homepage&&x.homepage!==x.url?a(x.homepage,t('Homepage','个人主页')):''}${x.source&&x.source!==x.homepage?a(x.source,t('Faculty profile','教师介绍')):''}</div></div></div>`).join('');
 const publications=[...d.publications];
 const renderPubs=(items)=>{let lastYear=null;return items.map(p=>{
  const head=lastYear===p.year?'':`<div class="year">${esc(p.year)}</div>`;lastYear=p.year;

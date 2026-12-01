@@ -8,7 +8,7 @@ window.SITE = {
   "affiliationCN": "电子科技大学 · 计算机科学与工程学院",
   "positionEN": "Ph.D. Student (Direct-entry)",
   "positionCN": "博士研究生（直博）",
-  "email": "2022090914006@std.uestc.edu.cn",
+  "email": "haoyubian04@gmail.com",
   "github": "https://github.com/242666",
   "orcid": "",
   "cv": "",
@@ -391,8 +391,22 @@ window.SITE = {
       "detailEN": "Professor and doctoral supervisor, UESTC; national-level young talent (overseas track). Research: computer vision, multimodal foundation models, generative AI, embodied intelligence, and adversarial robustness.",
       "detailCN": "电子科技大学计算机科学与工程学院教授、博士生导师；国家级青年人才（海外）。研究方向：计算机视觉、多模态大模型、生成式 AI、具身智能与对抗鲁棒性。",
       "url": "https://scholar.google.com/citations?user=lvhxhyQAAAAJ&hl=en",
-      "homepage": "https://chaoningzhang.github.io/zh/",
-      "source": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/21502?yxsh=08"
+      "homepage": "https://www.scse.uestc.edu.cn/info/1081/17098.htm",
+      "source": "https://www.scse.uestc.edu.cn/info/1081/17098.htm",
+      "photo": "assets/advisors/chaoning-zhang.jpg",
+      "photoSource": "https://scholar.google.com/citations?user=lvhxhyQAAAAJ&hl=en"
+    },
+    {
+      "en": "Assoc. Prof. Caiyan Qin — Research Collaborator",
+      "cn": "秦彩燕 副教授 — 合作导师",
+      "date": "",
+      "detailEN": "Associate professor and doctoral supervisor, School of Robotics and Advanced Manufacturing, Harbin Institute of Technology (Shenzhen). Research interests: AI applications in engineering, renewable energy utilization, and heat and mass transfer.",
+      "detailCN": "哈尔滨工业大学（深圳）智能学部机器人与先进制造学院副教授、博士生导师。研究方向：人工智能工程应用、新能源利用、传热传质。",
+      "url": "https://scholar.google.com/citations?user=q4n7oe0AAAAJ&hl=en",
+      "homepage": "https://homepage.hit.edu.cn/qincaiyan",
+      "source": "https://sram.hitsz.edu.cn/szdw/qzjs/dlgcjgcrwl.htm",
+      "photo": "assets/advisors/caiyan-qin.jpg",
+      "photoSource": "https://scholar.google.com/citations?user=q4n7oe0AAAAJ&hl=en"
     },
     {
       "en": "Researcher Shaoning Zeng — Research Mentor",
@@ -400,9 +414,11 @@ window.SITE = {
       "date": "",
       "detailEN": "Researcher and head of the DICT research team, Yangtze Delta Region Institute (Huzhou), UESTC. Research: self-evolving AI agents, autonomous robotic perception, computer vision, and medical image analysis.",
       "detailCN": "电子科技大学长三角研究院（湖州）研究员，数智融合创新研究团队（DICT）负责人。研究方向：自进化 AI 智能体、机器人自主感知、计算机视觉、医学影像分析。",
-      "url": "https://scholar.google.com/citations?user=4ySzHlYAAAAJ&hl=en",
+      "url": "https://scholar.google.com/citations?hl=en&user=4ySzHlYAAAAJ&view_op=list_works&sortby=pubdate",
       "homepage": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/21286?yxsh=08",
-      "source": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/21286?yxsh=08"
+      "source": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/21286?yxsh=08",
+      "photo": "assets/advisors/shaoning-zeng.jpg",
+      "photoSource": "https://scholar.google.com/citations?hl=en&user=4ySzHlYAAAAJ&view_op=list_works&sortby=pubdate"
     },
     {
       "en": "Assoc. Prof. Yunbo Rao — Research Mentor",
