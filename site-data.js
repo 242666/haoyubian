@@ -148,6 +148,54 @@ window.SITE = {
   "services": [],
   "publications": [
     {
+      "title": "LocalMix-PINN: Locally Adaptive Spectral Mixing for Physics-Informed Neural Networks",
+      "authors": "Yi Lu, Haoyu Bian, Hao Zhao, Zhicheng Wang, Kuien Liu, Wei Dong, Guoqing Wang, Caiyan Qin",
+      "year": 2027,
+      "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2027), AI4Sciences Track.",
+      "highlight": "KDD 2027 · CCF-A · Accepted (Poster)",
+      "noteEN": "Accepted for poster presentation; proceedings publication pending.",
+      "noteCN": "AI4Sciences Track，Poster 录用，待正式见刊。",
+      "category": "accepted",
+      "paper": "",
+      "code": "",
+      "project": "",
+      "extras": [],
+      "featured": true,
+      "date": "2027"
+    },
+    {
+      "title": "Train Attached, Deploy Detached: Distilling LLM Attention for Memory Selection in LLM Agents",
+      "authors": "Jinxin Liu, Chenghao Li, Rui Huang, Bofan Zhu, Haoyu Bian",
+      "year": 2027,
+      "venue": "AAAI Conference on Artificial Intelligence (AAAI 2027).",
+      "highlight": "AAAI 2027 · CCF-A · Accepted",
+      "noteEN": "Accepted; proceedings publication pending.",
+      "noteCN": "已录用，待正式见刊。",
+      "category": "accepted",
+      "paper": "",
+      "code": "",
+      "project": "",
+      "extras": [],
+      "featured": true,
+      "date": "2027"
+    },
+    {
+      "title": "QCU-PdM: Quality-, Cost-, and Uncertainty-Aware Decisions for Predictive Maintenance",
+      "authors": "Songbo Zhang, Ran Zhuo, Haoyu Bian, Shaoning Zeng*",
+      "year": 2026,
+      "venue": "10th Asian Conference on Artificial Intelligence Technology, 2026.",
+      "highlight": "2026 · Accepted (Poster)",
+      "noteEN": "Accepted for poster presentation; proceedings publication pending. * Corresponding author.",
+      "noteCN": "Poster 录用，待正式见刊。* 通讯作者。",
+      "category": "accepted",
+      "paper": "",
+      "code": "",
+      "project": "",
+      "extras": [],
+      "featured": true,
+      "date": "2026"
+    },
+    {
       "title": "SD-PSFNet: Sequential and Dynamic Point Spread Function Network for Image Deraining",
       "authors": "Jiayu Wang*, Haoyu Bian*, Haoran Sun, Shaoning Zeng",
       "year": 2026,
@@ -321,6 +369,12 @@ window.SITE = {
     }
   ],
   "news": [
+    {
+      "date": "2026",
+      "en": "LocalMix-PINN accepted for poster presentation at KDD 2027 (AI4Sciences Track, CCF-A).",
+      "cn": "LocalMix-PINN 获 KDD 2027（CCF-A，AI4Sciences Track）Poster 录用。",
+      "url": ""
+    },
     {
       "date": "2026-05",
       "en": "Our work on autoregression-free neural operators is available on arXiv.",
