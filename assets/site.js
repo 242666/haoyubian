@@ -29,8 +29,7 @@ const renderPubs=(items)=>{let lastYear=null;return items.map(p=>{
  const authors=esc(p.authors).replace(/Haoyu Bian(\*)?/g,'<strong>Haoyu Bian$1</strong>');
  return head+`<article class="pub">${p.paper?`<a class="pub-title" href="${href(p.paper)}">${esc(p.title)}</a>`:`<span class="pub-title">${esc(p.title)}</span>`}<p class="authors">${authors}</p><p class="venue">${esc(p.venue)}</p>${p.highlight?`<p class="pub-highlight">${esc(p.highlight)}</p>`:''}${t(p.noteEN,p.noteCN)?`<p class="small">${esc(t(p.noteEN,p.noteCN))}</p>`:''}${p.paper||p.code||p.project||(p.extras||[]).length?`<div class="paperlinks">${a(p.paper,t('Paper','论文'))}${a(p.code,t('Code','代码'))}${a(p.project,t('Challenge','赛事'))}${(p.extras||[]).map(x=>a(x.url,x.label)).join('')}</div>`:""}</article>`;
 }).join('');};
-const accepted=renderPubs(publications.filter(p=>p.category==='accepted'));
-const pubs=renderPubs(publications.filter(p=>p.category==='published'));
+const pubs=renderPubs(publications.filter(p=>p.category==='published'||p.category==='accepted').sort((a,b)=>b.year-a.year));
 const preprints=renderPubs(publications.filter(p=>p.category==='preprint'));
 const news=d.news.map(n=>`<div class="news-row"><time class="date" datetime="${esc(n.date)}">${esc(n.date)}</time><div>${esc(t(n.en,n.cn))} ${a(n.url,t('Paper','论文'))}</div></div>`).join('');
 document.getElementById('main').innerHTML=`
@@ -40,7 +39,6 @@ ${section('news',t('News','学术动态'),`<div class="news">${news}</div>`)}
 ${section('advisors',t('Advisors and Research Mentors','导师与合作指导教师'),advisorList(d.advisors))}
 ${section('education',t('Education','教育背景'),list(d.education))}
 ${section('experience',t('Research Experience','科研经历'),list(d.experience))}
-${section('accepted',t('Accepted & Forthcoming Papers','录用与待刊论文'),accepted)}
 ${section('publications',t('Publications','论文成果'),`<p class="small">${t('For more publications, please visit my','更多论文请参阅我的')} ${a(d.scholar,'Google Scholar')}.</p>${pubs}`)}
 ${section('preprints',t('Preprints','预印本'),preprints)}
 ${section('projects',t('Projects','实践项目'),list(d.projects))}
